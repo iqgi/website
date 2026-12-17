@@ -4,6 +4,24 @@
     border: none;
     font-weight: normal;
     font-size: 16px;
-    background-color: #161616;
-    color: #ffffff;
+}
+
+.content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    width: fit-content;
+    height: fit-content;
+    padding: 4px;
+    background: red;
+    background-color: #e4e4e4;
+    border: 2px solid #cccccc;
+    border-radius: 8px;
+    box-shadow: 2px 2px 1px 1px #333333;
+}
+
+footer {
+    position: absolute;
+    bottom: 0;
 }
